@@ -31,7 +31,6 @@ Lumina Sign is a high-performance, AI-driven sign language recognition and learn
 Configure your environment variables in `backend/.env` (Gemini API key, MySQL details, and mail SMTP), then run:
 ```bash
 cd backend
-pip install -r requirements.txt
 python run.py
 ```
 
