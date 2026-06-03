@@ -1,0 +1,41 @@
+# --- Dự án DoAnChuyenNganh3 ---
+
+# 1. Bỏ qua dữ liệu nặng (Video và Dataset lớn)
+training/videos/
+training/keypoints/
+*.npy
+*.zip
+
+# 2. Bỏ qua môi trường ảo và thư viện
+node_modules/
+**/node_modules/
+venv/
+venv_mp/
+training/venv_mp/
+.env
+
+# 3. Bỏ qua các file tạm của Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 4. Bỏ qua các file tạm của Expo/React Native
+.expo/
+dist/
+build/
+.next/
+
+# 5. File hệ thống
+.DS_Store
+Thumbs.db
+.vscode/
+
+backend/archive/
+
+# Thêm dòng này vào cuối file .gitignore nếu muốn bỏ qua checkpoint
+backend/weights/latest_checkpoint.pth
+backend/weights/best_tgcn_model_old2.pth
+backend/weights/model_old/
+unused_archive/
